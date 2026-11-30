@@ -1,0 +1,8 @@
+Python 3.12.10
+git version 2.40.1.windows.1
+ollama version is 0.40.17
+
+Name: ollama
+Version: 0.6.3
+Name: mcp
+Version: 1.28.0

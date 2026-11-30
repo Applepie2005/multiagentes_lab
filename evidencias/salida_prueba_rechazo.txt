@@ -1,0 +1,30 @@
+test_agregar (test_tareas.TestTareas.test_agregar) ... ok
+test_filtrar_por_prioridad (test_tareas.TestTareas.test_filtrar_por_prioridad) ... ok
+test_filtrar_prioridad_invalida (test_tareas.TestTareas.test_filtrar_prioridad_invalida) ... ok
+test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida) ... FAIL
+test_prioridad_mayuscula_rechazada (test_tareas.TestTareas.test_prioridad_mayuscula_rechazada) ... FAIL
+test_prioridad_por_defecto (test_tareas.TestTareas.test_prioridad_por_defecto) ... ok
+test_titulo_vacio (test_tareas.TestTareas.test_titulo_vacio) ... ok
+
+======================================================================
+FAIL: test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Allisson\OneDrive - Universidad Tecnológica de Panamá\8vo semestre\tópicosII\labs\lab16\multiagentes_lab\tests\test_tareas.py", line 20, in test_prioridad_invalida
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+======================================================================
+FAIL: test_prioridad_mayuscula_rechazada (test_tareas.TestTareas.test_prioridad_mayuscula_rechazada)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\Allisson\OneDrive - Universidad Tecnológica de Panamá\8vo semestre\tópicosII\labs\lab16\multiagentes_lab\tests\test_tareas.py", line 24, in test_prioridad_mayuscula_rechazada
+    with self.assertRaises(ValueError):
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ValueError not raised
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.001s
+
+FAILED (failures=2)

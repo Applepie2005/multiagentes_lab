@@ -1,0 +1,4 @@
+Modo (proponer/revisar/documentar): [11/30/26 13:50:42] INFO     HTTP Request: POST                  _client.py:1025
+                             http://127.0.0.1:11434/api/chat
+                             "HTTP/1.1 200 OK"
+Revise evidencias/04_documentador.md. README no se escribió solo.

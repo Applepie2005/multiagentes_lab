@@ -1,0 +1,13 @@
+Run 46489267222
+Evento: pull_request
+Rama: feat/prioridad
+Commit: se quitó la validación de prioridad en agregar
+Conclusion: failure
+Job test: fail en 5s, exit code 1 (ID 142097114813)
+Job delivery: skipping
+URL: https://github.com/aiedupan/multiagentes_lab/actions/runs/46489267222
+
+El runner ejecutó python -m unittest discover -s tests -v.
+Fallaron test_prioridad_invalida y test_prioridad_mayuscula_rechazada:
+AssertionError: ValueError not raised.
+El detalle está en salida_ci_rojo_log.txt.

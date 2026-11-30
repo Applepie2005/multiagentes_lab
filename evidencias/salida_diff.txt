@@ -1,0 +1,69 @@
+diff --git a/tareas.py b/tareas.py
+index 177200b..cc84c3c 100644
+--- a/tareas.py
++++ b/tareas.py
+@@ -1,11 +1,22 @@
+-def agregar(tareas, titulo):
++PRIORIDADES = ("alta", "media", "baja")
++
++
++def agregar(tareas, titulo, prioridad="media"):
+     titulo = titulo.strip()
+     if not titulo:
+         raise ValueError("Título obligatorio")
+-    tarea = {"id": len(tareas) + 1, "titulo": titulo}
++    if prioridad not in PRIORIDADES:
++        raise ValueError("Prioridad inválida")
++    tarea = {"id": len(tareas) + 1, "titulo": titulo, "prioridad": prioridad}
+     tareas.append(tarea)
+     return tarea
+
+
+ def pendientes(tareas):
+     return list(tareas)
++
++
++def filtrar_por_prioridad(tareas, prioridad):
++    if prioridad not in PRIORIDADES:
++        raise ValueError("Prioridad inválida")
++    return [tarea for tarea in tareas if tarea["prioridad"] == prioridad]
+diff --git a/tests/test_tareas.py b/tests/test_tareas.py
+index c151427..fe012ba 100644
+--- a/tests/test_tareas.py
++++ b/tests/test_tareas.py
+@@ -1,6 +1,6 @@
+ import unittest
+
+-from tareas import agregar, pendientes
++from tareas import agregar, filtrar_por_prioridad, pendientes
+
+
+ class TestTareas(unittest.TestCase):
+@@ -12,6 +12,27 @@ class TestTareas(unittest.TestCase):
+         with self.assertRaises(ValueError):
+             agregar([], " ")
+
++    def test_prioridad_por_defecto(self):
++        tarea = agregar([], "Estudiar")
++        self.assertEqual(tarea["prioridad"], "media")
++
++    def test_prioridad_invalida(self):
++        with self.assertRaises(ValueError):
++            agregar([], "Estudiar", "urgente")
++
++    def test_filtrar_por_prioridad(self):
++        tareas = []
++        agregar(tareas, "A", "alta")
++        agregar(tareas, "B", "baja")
++        agregar(tareas, "C", "alta")
++        filtradas = filtrar_por_prioridad(tareas, "alta")
++        self.assertEqual([tarea["titulo"] for tarea in filtradas], ["A", "C"])
++        self.assertEqual(len(tareas), 3)
++
++    def test_filtrar_prioridad_invalida(self):
++        with self.assertRaises(ValueError):
++            filtrar_por_prioridad([], "urgente")
++
+
+ if __name__ == "__main__":
+     unittest.main()
