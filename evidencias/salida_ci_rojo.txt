@@ -1,11 +1,12 @@
-Run 46489267222
+Run 46492824636
 Evento: pull_request
+Repositorio: Applepie2005/multiagentes_lab
 Rama: feat/prioridad
 Commit: se quitó la validación de prioridad en agregar
 Conclusion: failure
-Job test: fail en 5s, exit code 1 (ID 142097114813)
+Job test: fail, exit code 1 (ID 142109679438)
 Job delivery: skipping
-URL: https://github.com/aiedupan/multiagentes_lab/actions/runs/46489267222
+URL: https://github.com/Applepie2005/multiagentes_lab/actions/runs/46492824636
 
 El runner ejecutó python -m unittest discover -s tests -v.
 Fallaron test_prioridad_invalida y test_prioridad_mayuscula_rechazada:

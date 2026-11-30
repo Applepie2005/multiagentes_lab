@@ -1,42 +1,42 @@
-test	Run python -m unittest discover -s tests -v	∩╗┐2026-11-30T18:53:46.8703223Z ##[group]Run python -m unittest discover -s tests -v
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8705324Z ^[[36;1mpython -m unittest discover -s tests -v^[[0m
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8770596Z shell: /usr/bin/bash -e {0}
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8772003Z env:
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8773221Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8775238Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8777361Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8779360Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8781601Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8783592Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.8785247Z ##[endgroup]
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9929347Z test_agregar (test_tareas.TestTareas.test_agregar) ... ok
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9932745Z test_filtrar_por_prioridad (test_tareas.TestTareas.test_filtrar_por_prioridad) ... ok
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9936514Z test_filtrar_prioridad_invalida (test_tareas.TestTareas.test_filtrar_prioridad_invalida) ... ok
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9940426Z test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida) ... FAIL
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9944785Z test_prioridad_mayuscula_rechazada (test_tareas.TestTareas.test_prioridad_mayuscula_rechazada) ... FAIL
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9948324Z test_prioridad_por_defecto (test_tareas.TestTareas.test_prioridad_por_defecto) ... ok
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9951695Z test_titulo_vacio (test_tareas.TestTareas.test_titulo_vacio) ... ok
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9953520Z
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9954649Z ======================================================================
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9957175Z FAIL: test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida)
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9960174Z ----------------------------------------------------------------------
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9962452Z Traceback (most recent call last):
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9970638Z   File "/home/runner/work/multiagentes_lab/multiagentes_lab/tests/test_tareas.py", line 20, in test_prioridad_invalida
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9975700Z     with self.assertRaises(ValueError):
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9977206Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9978533Z AssertionError: ValueError not raised
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9979439Z
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9980004Z ======================================================================
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9982545Z FAIL: test_prioridad_mayuscula_rechazada (test_tareas.TestTareas.test_prioridad_mayuscula_rechazada)
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9985161Z ----------------------------------------------------------------------
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9986905Z Traceback (most recent call last):
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9989514Z   File "/home/runner/work/multiagentes_lab/multiagentes_lab/tests/test_tareas.py", line 24, in test_prioridad_mayuscula_rechazada
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9991926Z     with self.assertRaises(ValueError):
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9993348Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9994951Z AssertionError: ValueError not raised
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9995928Z
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9996663Z ----------------------------------------------------------------------
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9998092Z Ran 7 tests in 0.001s
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9998571Z
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:46.9998911Z FAILED (failures=2)
-test	Run python -m unittest discover -s tests -v	2026-11-30T18:53:47.0011050Z ##[error]Process completed with exit code 1.
+test	Run python -m unittest discover -s tests -v	∩╗┐2026-11-30T19:13:25.2224138Z ##[group]Run python -m unittest discover -s tests -v
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.2225371Z ^[[36;1mpython -m unittest discover -s tests -v^[[0m
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4202116Z shell: /usr/bin/bash -e {0}
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4202771Z env:
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4203275Z   pythonLocation: /opt/hostedtoolcache/Python/3.12.16/x64
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4204029Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib/pkgconfig
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4204955Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4205681Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4206346Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.12.16/x64
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4207007Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.12.16/x64/lib
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.4207597Z ##[endgroup]
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8725067Z test_agregar (test_tareas.TestTareas.test_agregar) ... ok
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8741214Z test_filtrar_por_prioridad (test_tareas.TestTareas.test_filtrar_por_prioridad) ... ok
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8743079Z test_filtrar_prioridad_invalida (test_tareas.TestTareas.test_filtrar_prioridad_invalida) ... ok
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8744370Z test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida) ... FAIL
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8746090Z test_prioridad_mayuscula_rechazada (test_tareas.TestTareas.test_prioridad_mayuscula_rechazada) ... FAIL
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8747342Z test_prioridad_por_defecto (test_tareas.TestTareas.test_prioridad_por_defecto) ... ok
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8748449Z test_titulo_vacio (test_tareas.TestTareas.test_titulo_vacio) ... ok
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8749019Z
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8749403Z ======================================================================
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8750404Z FAIL: test_prioridad_invalida (test_tareas.TestTareas.test_prioridad_invalida)
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8751531Z ----------------------------------------------------------------------
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8752522Z Traceback (most recent call last):
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8757591Z   File "/home/runner/work/multiagentes_lab/multiagentes_lab/tests/test_tareas.py", line 20, in test_prioridad_invalida
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8759115Z     with self.assertRaises(ValueError):
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8760001Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8760873Z AssertionError: ValueError not raised
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8761361Z
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8761784Z ======================================================================
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8763155Z FAIL: test_prioridad_mayuscula_rechazada (test_tareas.TestTareas.test_prioridad_mayuscula_rechazada)
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8764582Z ----------------------------------------------------------------------
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8766042Z Traceback (most recent call last):
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8767697Z   File "/home/runner/work/multiagentes_lab/multiagentes_lab/tests/test_tareas.py", line 24, in test_prioridad_mayuscula_rechazada
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8769324Z     with self.assertRaises(ValueError):
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8770403Z          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8771458Z AssertionError: ValueError not raised
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8772025Z
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8772639Z ----------------------------------------------------------------------
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8773814Z Ran 7 tests in 0.001s
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8774305Z
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8774923Z FAILED (failures=2)
+test	Run python -m unittest discover -s tests -v	2026-11-30T19:13:25.8786127Z ##[error]Process completed with exit code 1.

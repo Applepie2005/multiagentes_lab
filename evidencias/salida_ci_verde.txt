@@ -1,9 +1,10 @@
-Run 46489037413
+Run 46492641376
 Evento: pull_request
+Repositorio: Applepie2005/multiagentes_lab
 Rama: feat/prioridad
 Conclusion: success
-Job test: pass en 6s (ID 142096292693)
+Job test: pass (ID 142109015940)
 Job delivery: skipping
-URL: https://github.com/aiedupan/multiagentes_lab/actions/runs/46489037413
+URL: https://github.com/Applepie2005/multiagentes_lab/actions/runs/46492641376
 
 El job delivery no corre en un pull request. Solo corre en un push a main, y solo si test pasó.

@@ -1,0 +1,11 @@
+Run 46493018499
+Evento: push a main
+Repositorio: Applepie2005/multiagentes_lab
+Commit: 9a7962b Merge pull request #1
+Job test: pass en 5s (ID 142110365903)
+Job delivery: pass en 8s (ID 142110447647)
+Artefacto publicado: paquete-lab
+URL: https://github.com/Applepie2005/multiagentes_lab/actions/runs/46493018499
+
+Contenido descargado: paquete-lab/tareas.py
+Empaquetar este archivo no despliega la aplicación en ningún servidor.
