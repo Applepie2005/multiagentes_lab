@@ -20,6 +20,10 @@ class TestTareas(unittest.TestCase):
         with self.assertRaises(ValueError):
             agregar([], "Estudiar", "urgente")
 
+    def test_prioridad_mayuscula_rechazada(self):
+        with self.assertRaises(ValueError):
+            agregar([], "Estudiar", "Alta")
+
     def test_filtrar_por_prioridad(self):
         tareas = []
         agregar(tareas, "A", "alta")
